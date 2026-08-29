@@ -5,8 +5,8 @@ lists, building queues, troop training and more by driving a **real Chrome brows
 on your own machine — so it plays from your own session and your own IP, and your
 login never leaves your PC.
 
-<!-- Optional: drop a screenshot here once you have one -->
-<!-- ![Strigard](docs/screenshot.png) -->
+<img width="1334" height="1179" alt="Production" src="https://github.com/user-attachments/assets/b12eb9e8-14de-42c4-a530-d8f5f25c5de1" />
+
 
 ## Features
 
