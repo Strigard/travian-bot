@@ -40,8 +40,9 @@ you from a rented IP. Strigard runs on **your** computer instead:
 
 ## Download
 
-Grab the latest build from the [**Releases**](../../releases) page. The app
-updates itself automatically after that.
+Get the latest build from **[strigard.app](https://strigard.app/)**, or from the
+[Releases](https://github.com/Strigard/Strigard-releases/releases) page.
+
 
 
 ---
