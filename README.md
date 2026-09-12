@@ -17,10 +17,7 @@ login never leaves your PC.
 - **Troops & settlers** — priority training with resource thresholds; automatic
   settler training and expansion.
 - **NPC & resources** — keep resources balanced with NPC trades.
-- **Attack planner** — plan targets and time sends.
-- **Cropper finder** — find empty **15c / 9c** villages to settle, ranked by the
-  crop bonus a village there could reach from nearby oases.
-- **Oasis / elephant finder** — locate unoccupied oases holding animals to farm.
+- **Attack planner** — plan targets and time sends
 - **Server picker** — pick any official Travian world from the built-in directory.
 
 ## Why local?
